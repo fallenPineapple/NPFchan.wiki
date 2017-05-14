@@ -17,6 +17,8 @@ Next, we'll add a new user and grant all permissions on the npfchan database to 
 
 `grant all privileges on npfchan.* to 'senpai'@'localhost' identified by "senpaipass";`
 
+`flush privileges;`
+
 Exit the MySQL console by typing `exit;`
 
 Copy NPFchan into your web directory using either `git clone` (Recommended) or `cp -R` (Ensure that the permissions of your web directory is correct. Not doing so could lead to errors.)
