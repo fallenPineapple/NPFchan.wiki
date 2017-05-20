@@ -5,3 +5,7 @@ NPFchan is still beta software and it’s not going to come out of beta any time
 To use git, simply clone our git repository into your web directory with `git clone https://github.com/fallenPineapple/NPFchan.git`
 
 To update, run `git pull` and then run install.php. In addition, SQL may need to be imported, or a PHP script may need to be ran.
+
+### Based on
+
+[using git](https://web.archive.org/web/20121013173929/http://tinyboard.org/docs/?p=Git)
