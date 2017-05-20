@@ -8,18 +8,19 @@ Custom links can be defined by using key => value pairs.
 
 Examples:
 
-`// [ a / b / c ]`
-`$config['boards'] = array('a', 'b', 'c');`
+``          // [ a / b / c ]``
+      ``$config['boards'] = array('a', 'b', 'c');``
 
-`// [ a ] [ b / c ] [ d / e ] [ home ]`
-`$config['boards'] = array(`
-	`array('a'),`
-	`array('b', 'c'),`
-	`array('d', 'e'),`
-	`array('home' => '/')`
-`);`
+     ``// [ a ] [ b / c ] [ d / e ] [ home ]``
+      ``$config['boards'] = array(``
+	``array('a'),``
+	``array('b', 'c'),``
+	``array('d', 'e'),``
+	``array('home' => '/')``
+``);``
 
-`// PHP 5.4.0+ syntax`
-`$config['boards'] = [ ['a'], ['b', 'c'], ['d', 'e'], ['home' => '/'] ];`
+    `// PHP 5.4.0+ syntax`
+     `$config['boards'] = [ ['a'], ['b', 'c'], ['d', 'e'], ['home' => '/'] ];`
 
+Taken from:
 [Boardlinks](https://web.archive.org/web/20121016193333/http://tinyboard.org/docs/?p=Config/Boardlinks)
