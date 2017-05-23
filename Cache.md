@@ -24,3 +24,5 @@ $config['cache']['memcached'] = array(
 ```
 
 to your `instance-config.php`
+
+Taken from [Cache](https://web.archive.org/web/20121003095626/http://tinyboard.org/docs/?p=Config/Cache)
