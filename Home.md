@@ -1,2 +1,5 @@
 ### Welcome to the NPFchan wiki!
-See the sidebar for documentation.
+The home of vichan and NPFchan documentation.
+
+
+![Derpy](https://u.nya.is/pveicl.png)
