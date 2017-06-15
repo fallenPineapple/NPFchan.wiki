@@ -28,3 +28,6 @@ $config['spam']['hidden_inputs_expire'] = 60 * 60 * 2; // expires in 2 hours
 
 # Configuring
 If you’re not afraid of bots or if your site is somewhat popular, set `$config['spam']['hidden_inputs_max_pass']` and `$config['spam']['hidden_inputs_expire']` to something higher. Basically, `$config['spam']['hidden_inputs_max_pass']` defines how many people can visit a page at the same time and post, while `$config['spam']['hidden_inputs_expire']` defines the maximum amount of time you can sit on a page before posting.
+
+# "<database_name>.posts_board" doesn't exist
+You moved threads from a board and deleted that board. Remove the deleted boards from the catalog and sitemap themes (if you get the same error on the themes configuration page, your edit was still applied.) and then rebuild.
