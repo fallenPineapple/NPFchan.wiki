@@ -9,8 +9,8 @@ Run `install.php`. You will encounter an error. You should probably read my upst
 
 ```
 UPDATE_SCRIPT__SHADOW_DELETE.php
-UPDATE_SCRIPT__MOD_ARCHIVE_FOR_THREADS.php
 UPDATE_SCRIPT__ARCHIVING_OF_THREADS.php
+UPDATE_SCRIPT__MOD_ARCHIVE_FOR_THREADS.php
 UPDATE_SCRIPT__ARCHIVE_VOTING.php
 ```
 Do note that you will need to login to mod.php for any of these scripts to be ran. (Default username and password: admin/password)
