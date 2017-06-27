@@ -17,5 +17,5 @@ Do note that you will need to login to mod.php for any of these scripts to be ra
 
 `UPDATE_SCRIPT__HASHING_OF_IP_ADDRESSES.php` is only used for vichan migrations and upgrades from versions of NPFchan which did not support IP hashing at the time.
 
-Once you have run those scripts, you should be good to go. You may want to run `install.php` again.
+Once you have run those scripts, you should be good to go. You may want to run `install.php` again. In any case, make sure `.installed` is present.
 
