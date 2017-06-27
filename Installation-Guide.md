@@ -13,7 +13,7 @@ UPDATE_SCRIPT__MOD_ARCHIVE_FOR_THREADS.php
 UPDATE_SCRIPT__ARCHIVING_OF_THREADS.php
 UPDATE_SCRIPT__ARCHIVE_VOTING.php
 ```
-Do note that you will need to login to mod.php for any of these scripts to be ran.
+Do note that you will need to login to mod.php for any of these scripts to be ran. (Default username and password: admin/password)
 
 `UPDATE_SCRIPT__HASHING_OF_IP_ADDRESSES.php` is only used for vichan migrations and upgrades from versions of NPFchan which did not support IP hashing at the time.
 
