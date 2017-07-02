@@ -19,3 +19,6 @@ Do note that you will need to login to mod.php for any of these scripts to be ra
 
 Once you have run those scripts, you should be good to go. You may want to run `install.php` again. In any case, make sure `.installed` is present.
 
+# Troubleshooting
+## White page of death
+Make sure you installed the dependencies listed in README.MD, and restart php-fpm. If you get offered a download for install.php, you've incorrectly configured NGINX.
